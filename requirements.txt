@@ -1,10 +1,5 @@
-<<<<<<< HEAD
 streamlit
 pandas
 numpy
 xlsxwriter
-=======
-streamlit
-pandas
->>>>>>> 15af37eb928f81a5abbf3ceb42a26c774d7fe55a
 openpyxl
